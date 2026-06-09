@@ -1,64 +1,177 @@
+<!-- El uso de la Inteligencia Artificial en el desarrollo de mi código fue una herramienta valiosa, pero su efectividad depende estrictamente del criterio técnico del programador. Tras analizar mi código, ví que la IA aportó recomendaciones útiles enfocadas en la corrección de errores semánticos menores y sugerencias estéticas que optimizan la experiencia del usuario, haciendo la interfaz más limpia, accesible y atractiva para los visitantes. Este tipo de observaciones de optimización visual son valiosas para pulir el resultado final de un proyecto.
+Sin embargo, también evidencié las limitaciones técnicas de estas herramientas automatizadas. La IA sugirió como debilidad la ausencia de etiquetas estructurales de HTML5 como <header>, <nav>, <main> y <footer>, cuando en realidad estos elementos se encontraban explícitamente redactados y estructurados dentro del documento. Debido a este fallo de lectura o contexto por parte del modelo, no se realizó ningún ajuste sugerido, ya que la herramienta insistía de forma redundante en añadir código que ya estaba correctamente implementado en el archivo de trabajo.
+Esto demuestra que, aunque la IA identificó fortalezas generales en la limpieza de la estructura de la página, falló significativamente al diagnosticar las debilidades, detectando falsos positivos e inconsistencias inexistentes. En conclusión, este ejercicio deja una lección fundamental para la informática. La Inteligencia Artificial puede ser un asistente complementario de revisión rápida, pero nunca se debe confiar en sus respuestas. El verdadero control de calidad, la lógica de programación y la validación final del software siempre dependerán de nuestra mente y conocimientos.
+VERIFICACIÓN DE CRITERIOS:
+ - Requerimientos: Se incluyen header, nav, main, footer; tabla.
+ Se probó en Chrome, Firefox y Edge. Todos los
+enlaces funcionan. Todo está incluido excepto el video, ya que era opcional si un video o un audio. Algunos opciones se utilizó YT como herramienta de informacion, para cambiar color del background o agregar una barra de busqueda que encuentra cualquier palabra de la página.
+-->
+
 <html>
-<body>
+<header>
+    <h1 style="text-align: center;">🚴 Mis Pasatiempos Favoritos 💪 🏃</h1>
+</header>
 
-    <h1 style="text-align: center;">Mis Pasatiempos Favoritos</h1>
+<nav>
+    <a href="#ciclismo">Ciclismo</a> |
+    <a href="#gimnasio">Gimnasio</a> |
+    <a href="https://www.strava.com" target="_blank">Strava</a> |
+    <a href="#contacto">Contacto</a>
+</nav>
 
-    <hr>
 
-    <h2>Lista de Actividades Físicas</h2>
-    
-    <p>El deporte y el ejercicio constante son mi estilo de vida para tener una buena salud física y mental.</p>
-    
-    <ol>
-        <li>Ciclismo de Ruta</li>
-        <li>Rutas de montaña</li>
-        <li>Gimnasio</li>
-        <li>Correr</li>
-    </ol>
-    
+
+<div style="text-align: right;">
+    <input type="text" id="buscador" placeholder="Buscar en la página...">
+    <button onclick="buscarTexto()">Buscar</button>
+</div>
+
+<script>
+function buscarTexto() {
+    let texto = document.getElementById("buscador").value;
+
+    if (texto.trim() !== "") {
+        window.find(texto);
+    }
+}
+</script>
+
+<main>
+
+<hr>
+
+<h2>Lista de Actividades Físicas</h2>
+
+<p>El deporte y el ejercicio constante son mi estilo de vida para tener una buena salud física y mental.</p>
+
+<ol>
+    <li>Ciclismo de Ruta</li>
+    <li>Rutas de montaña</li>
+    <li>Gimnasio</li>
+    <li>Correr</li>
+</ol>
+
+<br>
+
+<h3 id="ciclismo"> Ciclismo de Ruta</h3>
+<img src="bici.jpg" alt="Bicicleta de ruta para entrenamiento" width="450">
+
+<ul>
+    <li>Intervalos</li>
+    <li>Fuerza</li>
+    <li>Entrenar potencia</li>
+    <li>Salir con amigos</li>
     <br>
+</ul>
 
-    <h3> Ciclismo de Ruta</h3>
-    <img src="bici.jpg" alt="Bicicleta de ruta para entrenamiento" width="450">
+<p>Además de la carretera, tambien me gusta el barro y caerme.</p>
 
-    <ul>
-        <li>Intervalos</li>
-        <li>Fuerza</li>
-        <li>Entrenar potencia</li>
-        <li>Salir con amigos</li>
-        <br>
-    </ul>
+<h3> Rutas de montaña</h3>
+<img src="mtb.jpg" alt="Bicicleta de ruta para entrenamiento" width="450">
 
-    <p>Además de la carretera, tambien me gusta el barro y caerme.</p>
+<ul>
+    <li>Salir a entrenar solo</li>
+    <li>Rutas de aventura y trillos</li>
+</ul>
 
-    <h3> Rutas de montaña</h3>
-    <img src="mtb.jpg" alt="Bicicleta de ruta para entrenamiento" width="450">
+<br>
 
-    <ul>
-        <li>Salir a entrenar solo</li>
-        <li>Rutas de aventura y trillos</li>
-    </ul>
+<h3 id="gimnasio">Gimnasio</h3>
 
-    <br>
+<ul>
+    <li>Pesas</li>
+    <li>Cardio</li>
+    <li>Entrenamiento de fuerza</li>
+    <img src="gym.jpg" alt="Bicicleta de ruta para entrenamiento" width="350">
+</ul>
 
-    <h3>Gimnasio</h3>
-    
-    <ul>
-        <li>Pesas</li>
-        <li>Cardio</li>
-        <li>Entrenamiento de fuerza</li>
-        <img src="gym.jpg" alt="Bicicleta de ruta para entrenamiento" width="350">
-    </ul>
+<br>
+<h3> Correr</h3>
+<h4>Running cardiovascular</h4>
 
-    <br>
-    <h3> Correr</h3>
-    <h4>Running cardiovascular</h4>
-    
-    <p>El atletismo complementa mis sesiones semanales, sirviendo como una opcion para despejar la mente cuando tengo mucho trabajo o tareas.</p>
-    
-    <img src="run.jpg" alt="Bicicleta de ruta para entrenamiento" width="350">
+<p>El atletismo complementa mis sesiones semanales, sirviendo como una opcion para despejar la mente cuando tengo mucho trabajo o tareas.</p>
 
-</body>
-</html>
+<img src="run.jpg" alt="Bicicleta de ruta para entrenamiento" width="350">
 
- 
+
+<h2>Tabla de Entrenamientos Semanales</h2>
+
+<table border="1">
+    <thead>
+        <tr>
+            <th>Actividad</th>
+            <th>Día</th>
+            <th>Duración</th>
+            <th>Nivel</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr>
+            <td>Ciclismo</td>
+            <td>Lunes</td>
+            <td>2 horas</td>
+            <td>Alto</td>
+        </tr>
+
+        <tr>
+            <td>Gimnasio</td>
+            <td>Martes</td>
+            <td>1 hora</td>
+            <td>Medio</td>
+        </tr>
+
+        <tr>
+            <td>Running</td>
+            <td>Miércoles</td>
+            <td>45 minutos</td>
+            <td>Medio</td>
+        </tr>
+
+        <tr>
+            <td>Mountain Bike</td>
+            <td>Jueves</td>
+            <td>3 horas</td>
+            <td>Alto</td>
+        </tr>
+
+        <tr>
+            <td>Ciclismo de Ruta</td>
+            <td>Sábado</td>
+            <td>4 horas</td>
+            <td>Alto</td>
+        </tr>
+    </tbody>
+</table>
+
+
+<h2>Mi música favorita para entrenar</h2>
+
+<audio controls>
+    <source src="Yves LaRock - Rise Up.mp3" type="audio/mpeg">
+    Tu navegador no soporta el elemento de audio.
+</audio>
+</tr>
+</tr>
+<h2>¿Por qué es bueno hacer ejercicio? 💪 </h2>
+</tr>
+<p>
+Hacer ejercicio es una de las mejores actividades que una persona puede incorporar a su rutina diaria, ya que aporta numerosos beneficios tanto para la salud física como para la salud mental. La actividad física ayuda a fortalecer los músculos, los huesos y las articulaciones, permitiendo que el cuerpo funcione de manera más eficiente y tenga una mejor resistencia para realizar las tareas cotidianas. Además, contribuye a mejorar la salud cardiovascular, ya que fortalece el corazón y favorece una adecuada circulación sanguínea, reduciendo el riesgo de padecer enfermedades como la hipertensión, problemas cardíacos y otras afecciones relacionadas con el sedentarismo. El ejercicio también es una herramienta muy efectiva para controlar el peso corporal, ya que ayuda a quemar calorías y a mantener un metabolismo activo. Por otra parte, practicar deporte con regularidad mejora la calidad del sueño, aumenta los niveles de energía y contribuye a una mejor condición física general. Los beneficios no se limitan únicamente al cuerpo, sino que también tienen un impacto positivo en la mente. Durante la actividad física, el organismo libera endorfinas, conocidas como las hormonas de la felicidad, las cuales ayudan a reducir el estrés, la ansiedad y la tensión acumulada por las responsabilidades diarias. Asimismo, realizar ejercicio puede mejorar la autoestima, la confianza personal y la capacidad de concentración. También fomenta valores importantes como la disciplina, la constancia y el esfuerzo, cualidades que pueden aplicarse en diferentes aspectos de la vida. Muchas actividades deportivas permiten además compartir tiempo con amigos, familiares o compañeros, fortaleciendo las relaciones sociales y promoviendo el trabajo en equipo. En conclusión, el ejercicio es una práctica fundamental para mantener una vida saludable, mejorar el bienestar físico y emocional, prevenir enfermedades y disfrutar de una mejor calidad de vida a corto y largo plazo.
+</p>
+</tr>
+</tr>
+
+ <hr>
+ <hr>
+
+
+</main>
+<footer id="contacto">
+    <p>Correo: andres@email.com</p>
+    <p>Teléfono: 8888-8888</p>
+    <p>© 2026 Andrés</p>
+</footer>
+
+
+
+<body style="background-color: lightgray;">
